@@ -1,0 +1,23 @@
+def write():
+    string=input("Enter the paragraph")
+    file=open("C:\\Users\\Tanis\\OneDrive\\Desktop\\Python\\my_file.txt",'w')
+    file.write(string)
+    file.close()
+def read():
+    with open("C:\\Users\\Tanis\\OneDrive\\Desktop\\Python\\my_file.txt") as file:
+        data=file.read()
+        file.close()
+        print('----------')
+        print("Original content")
+        print('----------')
+        print(data)
+    print('----------')
+    print("Modified content")
+    print('----------')
+    print(data.title())
+    print('----------')
+    print("Content in Reverse Order")
+    print('----------')
+    print(data[::-1])
+write()
+read()
